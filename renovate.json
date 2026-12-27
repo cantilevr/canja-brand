@@ -4,7 +4,7 @@
     "config:recommended"
   ],
   "semanticCommits": "disabled",
-  "commitMessagePrefix": "LUME-0:",
+  "commitMessagePrefix": "CANJA-0:",
   "packageRules": [
     {
       "matchUpdateTypes": [

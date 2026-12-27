@@ -1,6 +1,6 @@
 # Canja's brand rules
 
-Every rule settled on 23 December 2026. The Brand document (doc-47, in `lume-backlog`) is the reference:
+Every rule settled on 23 December 2026. The Brand document (doc-47, in `canja-backlog`) is the reference:
 if the two disagree, it wins. The drawing details and the reasons are only here.
 
 ## Name

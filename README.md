@@ -1,6 +1,6 @@
-# lume-brand
+# canja-brand
 
-The brand of Canja, lume's new name: its logo, icon, rules and design canvas. Every app and document
+The brand of Canja: its logo, icon, rules and design canvas. Every app and document
 takes them from here.
 
 | | |
@@ -13,8 +13,8 @@ takes them from here.
 | `canvas/source/` | The canvas's own files, to import again |
 | `motion/launch/` | The launch video, picture and music, as code: `npm ci`, then `npm run render` writes it to `out/` (not in git) |
 
-The Brand document (doc-47, in `lume-backlog`) is the reference for the rules. The apps' colours and type
-come from `lume-tokens`.
+The Brand document (doc-47, in `canja-backlog`) is the reference for the rules. The apps' colours and type
+come from `canja-tokens`.
 
 The boards are kept as they were, including what was turned down: they show how the brand was made.
 Their pages take the fonts from Google Fonts; the pictures and the PDF need nothing.
