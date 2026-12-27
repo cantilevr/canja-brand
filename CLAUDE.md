@@ -1,4 +1,4 @@
-# lume-brand
+# canja-brand
 
 The brand's files; read `README.md` and `RULES.md` first.
 
